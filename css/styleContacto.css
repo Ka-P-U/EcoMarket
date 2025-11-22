@@ -1,0 +1,228 @@
+* {
+  text-decoration: none;
+  box-sizing: border-box;
+}
+.header-transparente {
+  opacity: 0.8;
+  background-image: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.8),
+    rgba(0, 0, 0, 0.8)
+  );
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+header {
+  background-image: linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url(./imagenPrincipal.png);
+  justify-content: space-between;
+  height: clamp(3rem, 6vw, 7vw);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  align-items: center;
+  position: fixed;
+  padding: 0 5%;
+  display: flex;
+  width: 100%;
+  left: 0;
+  top: 0;
+}
+body {
+  grid-template-rows: auto 1fr auto;
+  background-color: #faf6e9;
+  min-height: 100vh;
+  display: grid;
+  margin: 0;
+}
+
+/* ENCABEZADO */
+.titulo {
+  font-family: "cooper black";
+  color: #fffdf6;
+  font-size: 4vw;
+}
+.color-titulo {
+  color: #a0c878;
+}
+.navegacion {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 3vw;
+}
+.navegacion a {
+  font-family: "arial", sans-serif;
+  text-decoration: none;
+  position: relative;
+  font-weight: 700;
+  font-size: 1.2vw;
+  color: #fffdf6;
+  margin: 0 1vw;
+}
+.navegacion a:hover {
+  color: #a0c878;
+}
+.navegacion a::after {
+  transition: width 0.5s ease;
+  background-color: #a0c878;
+  position: absolute;
+  content: "";
+  height: 3px;
+  bottom: 0;
+  width: 0;
+  left: 0;
+}
+.navegacion a:hover::after {
+  width: 100%;
+}
+.menu-icono {
+  width: 5vw;
+}
+header label {
+  cursor: pointer;
+  display: none;
+}
+#menu {
+  display: none;
+}
+main {
+  padding: 7vw 10vw 5vw 3vw;
+  display: flex;
+}
+main .seccion-formulario p {
+  font-family: "arial", sans-serif;
+  padding-right: 1vw;
+  text-align: justify;
+  font-size: 1.2vw;
+}
+main section label {
+  font-family: "arial", sans-serif;
+}
+main .seccion-formulario input {
+  background-color: #fffdf6;
+  border-radius: 0.5vw;
+  padding-left: 1vw;
+  padding: 3px;
+}
+main .seccion-formulario {
+  margin: 0 10vw;
+  flex: 40%;
+}
+main .seccion-formulario h2 {
+  font-family: "cooper black";
+  text-shadow: darkgreen 2px 2px 3px;
+  color: #a0c878;
+  font-size: 3.1vw;
+}
+main .informacion-contactos {
+  padding-left: 0vw;
+  flex: 45%;
+}
+main .informacion-contactos h3 {
+  text-shadow: darkgreen 2px 2px 3px;
+  font-family: "cooper black";
+  color: #a0c878;
+  font-size: 3vw;
+}
+main .informacion-contactos li {
+  font-family: "roboto", sans-serif;
+  font-size: 1.2vw;
+  margin-top: 1vw;
+}
+main .seccion-formulario h3 {
+  font-family: "jumble", cursive;
+  font-weight: 700;
+  padding: 0 0 0 0;
+  color: #a0c878;
+  font-size: 2vw;
+}
+main .seccion-formulario .enviarmensaje {
+  font-family: "arial", sans-serif;
+  border: 3px solid black;
+  box-shadow: 0.1em 0.1em;
+  background: #ddeb9d;
+  padding: 0.6em 1.3em;
+  border-radius: 0.4em;
+  font-weight: 900;
+  font-size: 15px;
+  cursor: pointer;
+}
+main .seccion-formulario .enviarmensaje:hover {
+  transform: translate(-0.05em, -0.05em);
+  box-shadow: 0.15em 0.15em;
+}
+main .seccion-formulario .enviarmensaje:active {
+  transform: translate(0.05em, 0.05em);
+  box-shadow: 0.05em 0.05em;
+}
+
+footer {
+  background-color: #a0c878;
+  border: darkgreen solid 2px;
+}
+footer p {
+  font-family: "roboto", sans-serif;
+  text-align: center;
+  color: #fffdf6;
+  padding: 2vw;
+  margin: 0;
+}
+footer .contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 6vw;
+}
+@media (width >=100px) and (width <= 800px) {
+  article {
+    border-radius: 5vw;
+  }
+  footer .contenedor {
+    height: 10vw;
+  }
+  footer p {
+    padding: 2vw;
+  }
+  nav {
+    padding: 10px 0px;
+  }
+  header label {
+    display: initial;
+  }
+  #productos-destacados h2 {
+    padding: 4vw 0 0 0;
+  }
+  .contenedor-productos-destacados {
+    flex-direction: column;
+  }
+  .navegacion {
+    padding: 2vw;
+    margin: 0;
+  }
+  .navegacion a {
+    font-size: 2.2vw;
+  }
+  .navegacion a:hover {
+    color: grey;
+  }
+  .navegacion {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    background-color: #a0c878;
+    display: none;
+  }
+  .mobile {
+    margin: 0 0 20px 0;
+    width: 100%;
+  }
+  #menu:checked ~ .navegacion {
+    display: initial;
+  }
+}

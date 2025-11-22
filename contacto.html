@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="./css/styleContacto.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacto | EcoMarket</title>
+    </head>
+
+
+    <body>
+        <header>
+            <a class="contenedor-titulo" href="./index.html">
+                <h1 class="titulo">
+                    <span class="color-titulo">Eco</span>
+                    Market
+                </h1>  
+            </a>
+            <input type="checkbox" id="menu"/>
+                <label for="menu">
+                    <img src="./productos/menu.png" alt="icono de menu" class="menu-icono">
+                </label>
+            <nav class="navegacion">       <!-- SECCION DE HIPERVINCULOS  -->    
+                <a href="./productos.html">PRODUCTOS</a>
+                <a href="./contacto.html">CONTACTO</a>                
+                <a href="./acerca.html">NOSOTROS</a>
+            </nav>      <!-- FIN DE SECCIÓN DE HIPERVINCULOS  -->
+        </header>
+        <main>
+            <div class="seccion-formulario">
+                <section>       <!-- SECCION DE FORMULARIO DE CONTACTO -->
+                    <h2 id="contacto">Contáctanos</h2>
+                    <p>Si tienes alguna pregunta, comentario o sugerencia, no dudes en ponerte en contacto con nosotros. Estamos aquí para ayudarte y mejorar tu experiencia en EcoMarket.</p>
+                    <h3>Formulario de Contacto</h3>
+                    <form action="#" method="post">
+                        <label for="name">Nombre:</label><br>
+                        <input type="text" placeholder="francis kaleb" id="name" name="name" required><br><br>
+                        <label for="email">Correo Electrónico:</label><br>
+                        <input type="email" placeholder="franciskpu@gmail.com" id="email" name="email" required><br><br>
+                        <label for="message">Mensaje:</label><br>
+                        <textarea id="message" name="message" cols="70" rows="10" required></textarea><br><br>
+                        <input class="enviarmensaje" type="submit" value="Enviar Mensaje">
+                </section>      <!-- FIN DE SECCION DE FORMULARIO DE CONTACTO -->
+            </div>
+            <div class="informacion-contactos">
+                <section>       <!-- SECCION DE INFORMACION DE CONTACTO -->
+                    <h3>Información de Contacto:</h3>
+                    <li>Dirección: Pj. Los Tulipanes - URB. La Planicie</li>
+                    <li>Teléfono: +51 961 873 397</li>
+                    <li>Correo Electrónico: info@ecomarket.com</li> 
+                </section>      <!-- FIN DE SECCION DE INFORMACION DE CONTACTO -->
+            </div>
+        </main>
+        
+        <footer> 
+            <div class="contenedor">
+                <p>© 2025 EcoMarket. </p>
+            </div>
+        </footer> 
+    </body>
+    <script src="./js/index.js"></script>
+</html>
